@@ -77,56 +77,56 @@ section {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
 }
 
-.sobre-mim {
+#sobre-mim {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 
 @media (max-width: 768px) {
-  .sobre-mim {
+  #sobre-mim {
     grid-template-columns: 1fr;
   }
 }
-.formacao {
+#formacao {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 
 @media (max-width: 768px) {
-  .formacao {
+  #formacao {
     grid-template-columns: 1fr;
   }
 }
-.portfolio {
+#portfolio {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 
 @media (max-width: 768px) {
-  .portfolio {
+  #portfolio {
     grid-template-columns: 1fr;
   }
 }
 
-.contato {
+#contato {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 
 @media (max-width: 768px) {
-  .contato {
+  #contato {
     grid-template-columns: 1fr;
   }
 }
 
-.sobre-mim a,
-.formacao a,
-.portfolio a,
-.contato a {
+#sobre-mim a,
+#formacao a,
+#portfolio a,
+#contato a {
   display: inline-block;
   padding: 8px 16px;
   background-color: var(--cor-secundaria);
@@ -138,10 +138,10 @@ section {
   transition: background-color 0.3s ease;
 }
 
-.sobre-mim a,
-.formacao a,
-.portfolio a,
-.contato a {
+#sobre-mim a,
+#formacao a,
+#portfolio a,
+#contato a {
   display: inline-block; /* Mantém no fluxo do texto */
   padding: 6px 12px; /* Pequeno e discreto */
   background-color: var(--cor-secundaria);
@@ -155,14 +155,14 @@ section {
     color 0.2s ease;
 }
 
-.sobre-mim a:hover,
-.formacao a:hover,
-.portfolio a:hover,
-.contato a:hover,
-.sobre-mim a:focus,
-.formacao a:focus,
-.portfolio a:focus,
-.contato a:focus {
+#sobre-mim a:hover,
+#formacao a:hover,
+#portfolio a:hover,
+#contato a:hover,
+#sobre-mim a:focus,
+#formacao a:focus,
+#portfolio a:focus,
+#contato a:focus {
   background-color: #1e40af; /* Leve escurecimento no hover */
   color: var(--cor-branco);
 }
