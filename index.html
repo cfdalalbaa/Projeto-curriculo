@@ -4,63 +4,121 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Claudio Dalalba | Front-End Developer</title>
+    <title>Portfólio Profissional | Claudio Dalalba</title>
     <link rel="stylesheet" href="styles/style.css">
+    <script src="script.js"></script>
 </head>
 
 <body>
+
     <header>
-        <img src="img/logo.svg" alt="Logo de Claudio Dalalba, desenvolvedor front-end">
-        <nav>
-            <ul class="menu">
-                <li><a href="#sobre-mim">Sobre mim</a></li>
-                <li><a href="#formacao">Formação</a></li>
-                <li><a href="#portfolio">Portfólio</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
-        </nav>
+        <div class="container-nav">
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="#sobre-mim">Sobre</a></li>
+                    <li><a href="#formacao">Formação</a></li>
+                    <li><a href="#portfolio">Portfólio</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <!-- INTRO -->
-        <section class="intro">
-            <h1>Olá, eu sou Claudio Dalalba</h1>
-            <p>Desenvolvedor Front-End em formação, apaixonado por tecnologia, esportes e música.</p>
+        <section class="apresentacao" id="inicio">
+            <h1>Claudio Dalalba</h1>
+            <p>Desenvolvedor Front-End</p>
         </section>
 
-        <!-- SOBRE -->
-        <section id="sobre-mim">
+        <section id="sobre-mim" class="secao">
             <h2>Sobre mim</h2>
-            <p>Sou estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento web moderno.</p>
-            <a href="sobreMim.html">Saiba mais sobre mim</a>
+            <div class="conteudo">
+                <p>Estudante de desenvolvimento Front-End com olhar estratégico em Marketing Digital. Especializo-me na criação de interfaces projetadas para conversão, unindo design intuitivo e performance técnica. Meu foco é transformar requisitos de negócio em experiências digitais que não apenas atraem, mas retêm e convertem o usuário final.</p>
+
+                <p>Fora do VS Code, você vai me encontrar mantendo a disciplina na academia ou no ensaio com o coral. Sou um entusiasta de Cyber Security, e acredito que a constância que aplico nos esportes e na música é a mesma que move minha evolução no código. Além disso, como um bom vascaíno, entendo que estratégia e tática são fundamentais tanto no campo quanto no desenvolvimento web.</p>
+            </div>
         </section>
 
-        <!-- FORMAÇÃO -->
-        <section id="formacao">
+        <section id="formacao" class="secao">
             <h2>Formação</h2>
-            <p>Atualmente cursando ADS (EAD), com estudos contínuos em HTML, CSS, Javascript e boas práticas de desenvolvimento.</p>
-            <a href="formacao.html">Ver detalhes da minha formação</a>
+            <div class="conteudo">
+                <article>
+                    <h3>Ensino Superior</h3>
+                    <p><strong>Análise e Desenvolvimento de Sistemas</strong></p>
+                    <p>UNINTER | <em>Jul/2025 - Ago/2028 (previsão)</em></p>
+                </article>
+                <article>
+                    <h3>Cursos e Certificações</h3>
+                    <div class="categoria">
+                        <h4>Linguagem Java</h4>
+                        <ul>
+                            <li>Java: Criando a sua primeira aplicação (Alura - 8h)</li>
+                            <li>Java: Aplicando a Orientação a Objetos (Alura - 10h)</li>
+                        </ul>
+                    </div><br>
+                    <div class="categoria">
+                        <h4>Desenvolvimento Web & JavaScript</h4>
+                        <ul>
+                            <li>HTML e CSS: Ambiente, estrutura e estilo (Alura - 20h)</li>
+                            <li>JavaScript e HTML: Lógica de programação (Alura - 16h)</li>
+                            <li>Git e GitHub: Colaboração em projetos (Alura - 8h)</li>
+                            <li>Internet: Fundamentos da web (Alura - 8h)</li>
+                        </ul>
+                    </div><br>
+                    <div class="categoria">
+                        <h4>Marketing e Estratégia</h4>
+                        <ul>
+                            <li>Tráfego Pago: Estratégias e aplicações (Alura - 8h)</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
         </section>
 
-        <!-- PORTFÓLIO -->
-        <section id="portfolio">
+        <section id="portfolio" class="secao">
             <h2>Portfólio</h2>
-            <p>Projetos desenvolvidos com foco em estrutura, semântica e responsividade.</p>
-            <a href="portfolio.html">Ver meus projetos</a>
+            <div class="lista-projetos">
+                <article class="card">
+                    <h3>Projeto Redes Sociais</h3>
+                    <a class="projeto" href="https://cfdalalbaa.github.io/projeto-social/" target="_blank" rel="noopener noreferrer">Uma página com apenas html e css que utiliza iframes e navegacao entre eles.</a>
+                </article>
+                <article class="card">
+                    <h3>Projeto Cordel</h3>
+                    <a class="projeto" href="https://cfdalalbaa.github.io/projeto-cordel/" target="_blank" rel="noopener noreferrer">Uma página com apenas html e css sobre o Cordel de Milton Duarte com efeito Parallax no background.</a>
+                </article>
+            </div>
+            <p>Acesse meu <a href="https://github.com/cfdalalbaa" target="_blank">GitHub</a>.</p>
         </section>
 
-        <!-- CONTATO -->
-        <section id="contato">
+        <section id="contato" class="secao">
             <h2>Contato</h2>
-            <p>Entre em contato para oportunidades ou networking.</p>
-            <a href="contato.html">Ir para contato</a>
-        </section>
+            <form id="form-contato" action="#" method="POST">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome">
+                </div>
 
+                <div class="form-group">
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+                </div>
+
+                <button type="submit" id="btn-enviar">Enviar Mensagem</button>
+            </form>
+        </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Claudio Dalalba. Todos os direitos reservados.</p>
+        <p>&copy; 2026 Claudio Dalalba - Para fins academicos</p>
     </footer>
+
 </body>
 
 </html>
